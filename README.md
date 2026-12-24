@@ -1,7 +1,7 @@
 # Discord slash commands
 
 An early Node.js experiment from December 2020, made soon after Discord introduced slash commands. It is kept for
-history. It is not maintained and is not running anywhere.
+history and is not maintained.
 
 It registers commands with Discord's HTTP API and answers them from an Express server:
 
